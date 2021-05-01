@@ -1,1 +1,2 @@
 Frontend Design
+![https://github.com/CodeBendersTR/sunnywalk-frontend/blob/develop/public/images/FrontendDesign.png](https://github.com/CodeBendersTR/sunnywalk-frontend/blob/develop/public/images/FrontendDesign.png)
