@@ -1,4 +1,4 @@
-### ### ### ### ### ### Home
+[Home](https://github.com/CodeBendersTR/sunnywalk-frontend/wiki)
 
 [Source Code](https://github.com/CodeBendersTR/sunnywalk-frontend)
 
