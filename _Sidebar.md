@@ -1,7 +1,7 @@
 Home
 
 Project Management
-Project Collaboration### 
+Project Collaboration
 Trello Board
 Retrospective
 
