@@ -3,6 +3,7 @@ Home
 * [Source Code](https://github.com/CodeBendersTR/sunnywalk-frontend)
 
 Design
+* [Frontend Main page Design](https://github.com/CodeBendersTR/sunnywalk-frontend/blob/develop/public/images/FrontendDesign.png)
 
 Project Collaboration
 * [Miro - Collaboration Board](https://miro.com/app/board/o9J_lPLxpCw=/)
