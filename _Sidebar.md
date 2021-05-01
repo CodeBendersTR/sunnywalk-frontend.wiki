@@ -15,5 +15,5 @@ Retrospective
 * [Retro Board - All 8 weeks](https://miro.com/app/board/o9J_lOB90eQ=/)
 
 Documentation
-
+* [Project Specifications](https://github.com/CodeBendersTR/sunnywalk-doc)
 
